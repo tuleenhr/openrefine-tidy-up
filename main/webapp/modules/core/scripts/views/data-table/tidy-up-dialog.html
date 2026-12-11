@@ -1,0 +1,55 @@
+<div class="dialog-frame" style="min-width: 500px;">
+  <div class="dialog-border">
+    <div class="dialog-header" bind="dialogHeader"></div>
+    <form bind="form">
+    <div class="dialog-body" bind="dialogBody">
+      <!-- [START] Shown instead of the options while detecting, or when the column can't be tidied -->
+      <p bind="messageArea"></p>
+      <!-- [END] -->
+
+      <!-- [START] The date formats to choose from (filled in from the detect response) and the row | before | after preview, laid out like the Transform dialog's preview -->
+      <div bind="optionsArea" style="display: none;">
+        <!-- [START] Tidy Up – Tuleen: how to read dates like 03/05/2026; shown only once the column is detected as dates -->
+        <div bind="dateOrderArea">
+          <h3><span bind="or_views_tidyUpDateOrder"></span></h3>
+          <div>
+            <input type="radio" name="tidy-up-day-first" id="$tidy-up-month-first" value="false" bind="monthFirstRadio" checked>
+            <label for="$tidy-up-month-first" bind="or_views_tidyUpMonthFirst"></label>
+            <input type="radio" name="tidy-up-day-first" id="$tidy-up-day-first" value="true" bind="dayFirstRadio">
+            <label for="$tidy-up-day-first" bind="or_views_tidyUpDayFirst"></label>
+          </div>
+        </div>
+        <!-- [END] -->
+        <h3><span bind="or_views_tidyUpFormat"></span></h3>
+        <div bind="presetsContainer"></div>
+        <!-- [START] Tidy Up – Kelvin: H6 temperature conversion, keeping each cell's unit unless a target is chosen -->
+        <div bind="convertToContainer" style="display: none;">
+          <h3><label for="$tidy-up-target-unit" bind="or_views_tidyUpConvertTo"></label></h3>
+          <select id="$tidy-up-target-unit" bind="targetUnitSelect">
+            <option value="" bind="or_views_tidyUpDontConvert"></option>
+            <option value="C" bind="or_views_tidyUpCelsius"></option>
+            <option value="F" bind="or_views_tidyUpFahrenheit"></option>
+          </select>
+          <!-- [START] Tidy Up – Tuleen: the currency to convert prices to; shown only once the column is detected as prices -->
+          <div bind="currencyArea" style="display: none;">
+            <h3><label for="$tidy-up-currency" bind="or_views_tidyUpConvertToCurrency"></label></h3>
+            <select id="$tidy-up-currency" name="tidy-up-currency" bind="currencySelect"></select>
+          </div>
+          <!-- [END] -->
+        </div>
+        <!-- [END] -->
+        <h3><span bind="or_views_tidyUpPreview"></span></h3>
+        <p bind="previewMessage"></p>
+        <div bind="previewContainer" class="expression-preview-container" style="display: none;"></div>
+        <!-- Tidy Up – Tuleen: the exchange rate the preview used, e.g. "1 EUR = 1.0866 USD (2026-12-10)" -->
+        <p bind="rateLine" style="display: none;"></p>
+      </div>
+      <!-- [END] -->
+    </div>
+    <div class="dialog-footer" bind="dialogFooter">
+      <button class="button button-primary" type="submit" bind="okButton" disabled></button>
+      <button class="button" type="button" bind="cancelButton"></button>
+    </div>
+    </form>
+  </div>
+</div>

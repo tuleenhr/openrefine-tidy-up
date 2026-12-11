@@ -1,0 +1,21 @@
+date,name,price,temperature
+3/14/2026,Alice,$12,72°F
+03-15-2026,Bob,12.50 EUR,22 C
+"March 16, 2026",Carol,€3,98.6 degrees Fahrenheit
+2026-03-17,Daniel,12 riyal,100°F
+n/a,Elena,free,hot
+,Farah,"$1,234.50",-500 F
+3/18/2026,Grace,£8,20°C
+"March 19, 2026",Hugo,20 USD,68 F
+not a date,Imani,-$5,-40°F
+03/20/2026,Jonas,$0.99,37 degrees Celsius
+3/14/2026,Kai,n/a,15°C
+"March 21, 2026",Lina,15 EUR,60 F
+03-22-2026,Mateo,$7,
+2026-03-23,Nia,,70 F
+3/24/2026,Omar,3.50 GBP,25°C
+"March 25, 2026",Priya,$45.00,32°F
+03/26/2026,Rosa,¥500,0°C
+03-27-2026,Samir,9.99 EUR,18°C
+"March 28, 2026",Tessa,$100,20-25°C
+2026-03-29,Victor,$10,50°F
